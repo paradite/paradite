@@ -4,7 +4,7 @@ Hi, I am Zhu Liang.
 
 Check out my recent projects:
 
-**[Frontier Log](https://frontierlog.ai/)** - The AI timeline from official sources
+**[Frontier Log](https://frontierlog.ai/)** - The official record of AI events, models, benchmarks and stories
 
 **[The Ground Truth Newsletter](https://thegroundtruth.media/)** - My newsletter on AI and software engineering:
 
